@@ -1,0 +1,40 @@
+# Binaries
+cli-summarizer
+cli-summarizer.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output files
+*.out
+summary.txt
+
+# Cache directory
+.cache/
+
+# Test files
+test-*.txt
+large-*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+*.prof
+*.pprof
+cpu.prof
+mem.prof
+
